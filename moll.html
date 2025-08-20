@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOLLAH's Attack Test</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top left, #0f2027, #203a43, #2c5364);
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 50px;
+      border-radius: 25px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+      backdrop-filter: blur(12px);
+      animation: float 4s ease-in-out infinite;
+      position: relative;
+      z-index: 2;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 1.3rem;
+      opacity: 0.9;
+    }
+
+    .shield {
+      margin-top: 25px;
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background: linear-gradient(145deg, #00cccc, #00ffaa);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 2rem;
+      font-weight: bold;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-15px); }
+    }
+
+    .particles {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0; left: 0;
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    .particles span {
+      position: absolute;
+      display: block;
+      width: 6px;
+      height: 6px;
+      background: #00cccc;
+      opacity: 0.7;
+      border-radius: 50%;
+      animation: move 10s linear infinite;
+    }
+
+    .particles span:nth-child(1) { left: 20%; animation-duration: 12s; }
+    .particles span:nth-child(2) { left: 40%; animation-duration: 15s; }
+    .particles span:nth-child(3) { left: 60%; animation-duration: 10s; }
+    .particles span:nth-child(4) { left: 80%; animation-duration: 18s; }
+
+    @keyframes move {
+      from { top: 100%; opacity: 0; }
+      50% { opacity: 1; }
+      to { top: -10%; opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="particles">
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <div class="card">
+    <h1>💻 Hey MOLLAH!</h1>
+    <p>Please attack this website... if you can 😎</p>
+    <p><small>(Shield is active, good luck breaking it!)</small></p>
+    <div class="shield">🛡️</div>
+  </div>
+</body>
+</html>
